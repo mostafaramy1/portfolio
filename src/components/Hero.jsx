@@ -45,7 +45,7 @@ export default function Hero() {
       </figure>
 
       <ul className="hero__facts">
-        <li><strong>7</strong><span>projects live online,<br />click and try them</span></li>
+        <li><strong>4</strong><span>projects live online,<br />click and try them</span></li>
         <li><strong>7</strong><span>role dashboards in the<br />blood bank system</span></li>
         <li><strong>DEPI</strong><span>React track graduate<br />+ Route Academy</span></li>
       </ul>

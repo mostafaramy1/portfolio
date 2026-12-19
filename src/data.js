@@ -91,42 +91,6 @@ export const moreProjects = [
     ],
     image: './projects/task-portfolio.jpg',
   },
-  {
-    id: 'elitehomes',
-    title: 'EliteHomes',
-    summary:
-      'A real estate landing page with a full property search form, featured listings, tabbed services, a testimonial slider and an FAQ.',
-    stack: ['HTML', 'CSS', 'JavaScript'],
-    links: [
-      { label: 'Live site', href: 'https://mostafaramy1.github.io/EliteHomes/' },
-      { label: 'Code', href: 'https://github.com/mostafaramy1/EliteHomes' },
-    ],
-    image: './projects/elitehomes.webp',
-  },
-  {
-    id: 'uxreview',
-    title: 'The UX Review',
-    summary:
-      'A magazine-style blog landing page with a loud, brutalist look: article cards, trending list, categories, author bios and a newsletter signup.',
-    stack: ['HTML', 'CSS'],
-    links: [
-      { label: 'Live site', href: 'https://mostafaramy1.github.io/UX-Review-Blog/' },
-      { label: 'Code', href: 'https://github.com/mostafaramy1/UX-Review-Blog' },
-    ],
-    image: './projects/uxreview.webp',
-  },
-  {
-    id: 'dji-mavic-4-pro',
-    title: 'DJI Mavic 4 Pro',
-    summary:
-      'A product landing page for the DJI Mavic 4 Pro with a comparison table, specifications, customer ratings, related products and a responsive design.',
-    stack: ['HTML', 'CSS', 'JavaScript'],
-    links: [
-      { label: 'Live site', href: 'https://mostafaramy1.github.io/DJI-Mavic-4-Pro/' },
-      { label: 'Code', href: 'https://github.com/mostafaramy1/DJI-Mavic-4-Pro' },
-    ],
-    image: './projects/dji-mavic-4-pro.png',
-  },
 ]
 
 export const timeline = [
