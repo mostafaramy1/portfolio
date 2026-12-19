@@ -80,6 +80,39 @@ export const projects = [
 // Smaller projects, shown as compact cards under the main ones.
 export const moreProjects = [
   {
+    id: 'elitehomes',
+    title: 'EliteHomes',
+    summary:
+      'A responsive real estate landing page with a multi-field property search, featured listings, service tabs, testimonials and an FAQ.',
+    stack: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
+    links: [
+      { label: 'Live site', href: 'https://mostafaramy1.github.io/EliteHomes/' },
+    ],
+    image: './projects/elitehomes.webp',
+  },
+  {
+    id: 'ux-review',
+    title: 'The UX Review',
+    summary:
+      'A bold, brutalist magazine-style blog with article cards, trending stories, categories, author profiles and a newsletter signup.',
+    stack: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
+    links: [
+      { label: 'Live site', href: 'https://mostafaramy1.github.io/UX-Review-Blog/' },
+    ],
+    image: './projects/uxreview.webp',
+  },
+  {
+    id: 'dji-mavic-4-pro',
+    title: 'DJI Mavic 4 Pro',
+    summary:
+      'A polished product landing page for the DJI Mavic 4 Pro, presenting its camera, flight performance, pricing and product highlights.',
+    stack: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
+    links: [
+      { label: 'Live site', href: 'https://mostafaramy1.github.io/DJI-Mavic-4-Pro/' },
+    ],
+    image: './projects/dji-mavic-4-pro.png',
+  },
+  {
     id: 'task-portfolio',
     title: 'Task Portfolio',
     summary:
